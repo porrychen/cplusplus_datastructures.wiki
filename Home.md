@@ -1,0 +1,5 @@
+Welcome to the cplusplus_datastructures wiki!
+
+Makefile有三个非常有用的变量。分别是$@，$^，$<代表的意义分别是：
+
+$@--目标文件，$^--所有的依赖文件，$<--第一个依赖文件。
